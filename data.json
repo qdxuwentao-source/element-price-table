@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T18:40:48.608Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-26T05:44:42.741Z",
+  "date": "2026-12-26",
   "baseDate": "2026-08-28",
   "liveUpdated": [
     "Au",
@@ -11,7 +11,7 @@
     "Al"
   ],
   "notes": [
-    "USD/CNY=6.6887"
+    "USD/CNY=6.6886"
   ],
   "prices": {
     "H": {
@@ -123,10 +123,10 @@
       "note": null
     },
     "Al": {
-      "v": 17688.27,
+      "v": 17687.98,
       "unit": "元/吨",
       "product": "LME 铝期货（每日自动更新）",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "src": "Yahoo Finance",
       "chg": null,
       "note": "按实时汇率折算，可能含期货升贴水",
@@ -268,10 +268,10 @@
       "note": null
     },
     "Cu": {
-      "v": 81302.4,
+      "v": 81301.07,
       "unit": "元/吨",
       "product": "COMEX 铜期货（每日自动更新）",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "src": "Yahoo Finance",
       "chg": null,
       "note": "按实时汇率折算，可能含期货升贴水",
@@ -413,10 +413,10 @@
       "note": null
     },
     "Pd": {
-      "v": 199.91,
+      "v": 199.9,
       "unit": "元/克",
       "product": "NYMEX 钯金期货（每日自动更新）",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "src": "Yahoo Finance",
       "chg": null,
       "note": "按实时汇率折算，可能含期货升贴水",
@@ -426,7 +426,7 @@
       "v": 9.19,
       "unit": "元/克",
       "product": "COMEX 白银期货（每日自动更新）",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "src": "Yahoo Finance",
       "chg": null,
       "note": "按实时汇率折算，可能含期货升贴水",
@@ -670,17 +670,17 @@
       "v": 296.42,
       "unit": "元/克",
       "product": "NYMEX 铂金期货（每日自动更新）",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "src": "Yahoo Finance",
       "chg": null,
       "note": "按实时汇率折算，可能含期货升贴水",
       "live": true
     },
     "Au": {
-      "v": 784.21,
+      "v": 784.2,
       "unit": "元/克",
       "product": "COMEX 黄金期货（每日自动更新）",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "src": "Yahoo Finance",
       "chg": null,
       "note": "按实时汇率折算，可能含期货升贴水",
